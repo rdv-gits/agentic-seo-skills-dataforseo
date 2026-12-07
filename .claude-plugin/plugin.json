@@ -1,0 +1,18 @@
+{
+  "name": "agentic-seo-skills-dataforseo",
+  "version": "0.2.0",
+  "description": "Eight agentic SEO workflows for Claude, rebuilt on DataForSEO: content decline diagnosis, technical sprint triage, competitor growth investigation, brief generation, internal linking, portfolio decisions, AI citation mapping, and release regression monitoring.",
+  "author": {
+    "name": "rdv-gits (adapted from Faizan Ali)"
+  },
+  "keywords": [
+    "seo",
+    "content",
+    "dataforseo",
+    "search-console",
+    "geo",
+    "aeo",
+    "agentic"
+  ],
+  "license": "MIT"
+}

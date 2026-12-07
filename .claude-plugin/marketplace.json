@@ -1,0 +1,21 @@
+{
+  "name": "agentic-seo-skills-dataforseo",
+  "owner": {
+    "name": "rdv-gits"
+  },
+  "version": "0.2.0",
+  "description": "Agentic SEO workflow skills for Claude.",
+  "plugins": [
+    {
+      "name": "agentic-seo-skills-dataforseo",
+      "source": "./",
+      "description": "Eight agentic SEO workflows rebuilt on DataForSEO: diagnosis, triage, research, and monitoring.",
+      "category": "seo",
+      "tags": [
+        "seo",
+        "content",
+        "analytics"
+      ]
+    }
+  ]
+}
